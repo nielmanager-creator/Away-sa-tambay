@@ -1,0 +1,9 @@
+{
+  "appId": "com.bembang.awaysatambay",
+  "appName": "Away sa Tambay",
+  "webDir": ".",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#070d1c"
+  }
+}
