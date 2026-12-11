@@ -1,13 +1,21 @@
 {
-  "name": "AWAY SA TAMBAY: Arcade Edition",
+  "name": "AWAY SA TAMBAY: Barangay Legends",
   "short_name": "Away sa Tambay",
-  "description": "Filipino Street Brawl \u2014 Bisaya Real-Human Arcade Fighting Game. MADE BY LEONILO R.GALO",
+  "description": "Android MOBA 3-Lane Barangay Edition \u2014 Real-Human Fighters, Bisaya Voices, Events & Online Party. MADE BY LEONILO R.GALO",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
   "orientation": "landscape",
-  "background_color": "#0b0d14",
-  "theme_color": "#ea580c",
+  "background_color": "#070d1c",
+  "theme_color": "#070d1c",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
   "icons": [
     {
       "src": "./icon-192.png",
